@@ -19,13 +19,47 @@
 
     <Main>
 
+        <dialog modal="dialog">
+            <form action="">
+                <h3>Add Product</h3>
+                <p>Enter the products details</p>
+                <div>
+                    <label for="">Name</label>
+                    <input type="text" name="name">
+                </div>
+                <div>
+                    <label for="">Image</label>
+                    <input type="text" name="image">
+                </div>
+                <div>
+                    <label for="">Category</label>
+                    <select name="category">
+                        <option>Select category</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="">Price</label>
+                    <input type="number" name="price">
+                </div>
+                <div>
+                    <label for="">Qantity</label>
+                    <input type="text" name="availabe_qty">
+                </div>
+
+                <div>
+                    <button class="primary">Submit</button>
+                    <button type="button" class="">Cancel</button>
+                </div>
+            </form>
+        </dialog>
+
         <section class="filter-bar">
-            <button id="addProductBtn">Add Product</button>
-            <input type="text" name="search">
+            <button class="primary" id="addProductBtn">Add Product</button>
+            <input type="text" name="search" placeholder="type to search">
             <select>
                 <option>Select category</option>
             </select>
-            <button class="toggle-layout">Grid / List</button>
+            <button class="toggle-layout">&#2630;</button>
         </section>
 
         <section id="products">

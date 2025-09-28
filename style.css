@@ -4,6 +4,16 @@
 
 body, html{
     margin: 0;
+    background-color: #fdfdfd;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    max-width: 980px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
 }
 
 header{
@@ -14,6 +24,11 @@ header{
 
 header h1{
     font-size: 24px;
+}
+
+main{
+    background: white;
+    flex-grow: 1;
 }
 
 #shopping-cart{
@@ -32,3 +47,47 @@ header h1{
 section{
     padding: 5px;
 }
+
+input, select, button{
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: white;
+}
+
+button{
+    cursor: pointer;
+}
+
+button.primary{
+    background-color: rgb(40, 40, 199);
+    color: rgb(225, 225, 225);
+}
+
+button.toggle-layout{
+    border: none;
+}
+
+dialog{
+    border: none;
+    box-shadow: 5px 5px 5px #bfbfbf;
+    border-radius: 10px;
+    border: 1px solid #bfbfbf;
+}
+
+dialog::backdrop{
+    background-color: rgba(0, 0, 0, 0.25);
+}
+
+form > div{
+    display: flex;
+    flex-direction: column;
+    margin: 10px 0;
+}
+
+form > div:last-child{
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 10px;
+}
+

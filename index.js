@@ -13,8 +13,19 @@
 const product_catalogue = [];
 
 // Grab all the ui element
+const addProductDialog = document.querySelector("dialog");
 const addProductButton = document.querySelector("#addProductBtn");
-addProductButton.addEventListener("click", addProduct);
+addProductButton.addEventListener("click", () => {
+    addProductDialog.showModal();
+});
+
+console.log(addProductDialog.querySelector("button[type=button]"))
+addProductDialog.querySelector("button[type=button]").addEventListener("click", () => {
+    addProductDialog.close()
+});
+
+const form = document.querySelector("dialog form");
+form.addEventListener("submit", addProduct);
 
 const productCatalogUI = document.querySelector("#products");
 
@@ -36,8 +47,33 @@ function generate_product(name, price, category, image = "", availabe_qty = 0) {
     return product;
 }
 
-function addProduct() {
-    const name = prompt("Enter product name: ");
+function addProduct(evt) {
+    evt.preventDefault();
+    const frm = evt.target;
+    const formData = new FormData(frm);
+    console.log(formData.entries())
+
+    // Destructure the data from the form
+    const {
+        name,
+        price,
+        image,
+        category,
+        availabe_qty
+    } = formData.entries().reduce((a, b) => ({ ...a, [b[0]]: b[1] }), {});
+
+    const product = generate_product(
+        name,
+        price,
+        image,
+        category,
+        availabe_qty
+    );
+    product_catalogue.push(product);
+    productCatalogUI.innerHTML = "";
+    displayProductCatelogue();
+
+    /* const name = prompt("Enter product name: ");
     const price = prompt("Enter product price: ");
     const category = prompt("Enter product category: ");
     const image = prompt("Enter product image url: ");
@@ -48,7 +84,7 @@ function addProduct() {
     product_catalogue.push(product);
 
     productCatalogUI.innerHTML = "";
-    displayProductCatelogue();
+    displayProductCatelogue(); */
 }
 
 function displayProductCatelogue() {
@@ -66,7 +102,7 @@ function displayProductCatelogue() {
         product_container_div.appendChild(image)
         product_container_div.appendChild(productDescription);
 
-        
+
         productCatalogUI.appendChild(product_container_div)
 
         console.log("Product at i = ", i, product_at_i)
