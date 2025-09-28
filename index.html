@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css" />
     <title>Mini e-commerce</title>
 </head>
+
 <body>
-    
+
     <header>
         <h1>Mini e-commerce</h1>
         <div>
@@ -18,7 +20,7 @@
     <Main>
 
         <section class="filter-bar">
-            <button>Add Product</button>
+            <button id="addProductBtn">Add Product</button>
             <input type="text" name="search">
             <select>
                 <option>Select category</option>
@@ -26,17 +28,17 @@
             <button class="toggle-layout">Grid / List</button>
         </section>
 
-        <section class="products">
+        <section id="products">
 
             <!-- Product template -->
-            <div class="product">
+            <!-- <div class="product">
                 <img src="" />
-                <p class="description"></p>
+                <p class="name">nap</p>
             </div>
             <div class="product">
                 <img src="" />
                 <p class="description"></p>
-            </div>
+            </div> -->
 
         </section>
 
@@ -45,13 +47,15 @@
 
             </ul>
             <div>
-                <div><strong>Sub Total</strong>  <span>2000</span></div>
-                <div><strong>VAT</strong>  <span>2000</span></div>
-                <div><strong>Total</strong>  <span>2000</span></div>
+                <div><strong>Sub Total</strong> <span>2000</span></div>
+                <div><strong>VAT</strong> <span>2000</span></div>
+                <div><strong>Total</strong> <span>2000</span></div>
             </div>
         </div>
 
     </Main>
 
+    <script src="index.js"></script>
 </body>
+
 </html>
