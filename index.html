@@ -9,87 +9,8 @@
 </head>
 
 <body>
-
-    <header>
-        <h1>Mini e-commerce</h1>
-        <div>
-            <button>Cart <span>2</span></button>
-        </div>
-    </header>
-
-    <Main>
-
-        <dialog modal="dialog">
-            <form action="">
-                <h3>Add Product</h3>
-                <p>Enter the products details</p>
-                <div>
-                    <label for="">Name</label>
-                    <input type="text" name="name">
-                </div>
-                <div>
-                    <label for="">Image</label>
-                    <input type="text" name="image">
-                </div>
-                <div>
-                    <label for="">Category</label>
-                    <select name="category">
-                        <option>Select category</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="">Price</label>
-                    <input type="number" name="price">
-                </div>
-                <div>
-                    <label for="">Qantity</label>
-                    <input type="text" name="availabe_qty">
-                </div>
-
-                <div>
-                    <button class="primary">Submit</button>
-                    <button type="button" class="">Cancel</button>
-                </div>
-            </form>
-        </dialog>
-
-        <section class="filter-bar">
-            <button class="primary" id="addProductBtn">Add Product</button>
-            <input type="text" name="search" placeholder="type to search">
-            <select>
-                <option>Select category</option>
-            </select>
-            <button class="toggle-layout">&#2630;</button>
-        </section>
-
-        <section id="products">
-
-            <!-- Product template -->
-            <!-- <div class="product">
-                <img src="" />
-                <p class="name">nap</p>
-            </div>
-            <div class="product">
-                <img src="" />
-                <p class="description"></p>
-            </div> -->
-
-        </section>
-
-        <div id="shopping-cart">
-            <ul class="items">
-
-            </ul>
-            <div>
-                <div><strong>Sub Total</strong> <span>2000</span></div>
-                <div><strong>VAT</strong> <span>2000</span></div>
-                <div><strong>Total</strong> <span>2000</span></div>
-            </div>
-        </div>
-
-    </Main>
-
-    <script src="index.js"></script>
+    <div id="app"></div>
+    <script src="src/index.js" type="module"></script>
 </body>
 
 </html>

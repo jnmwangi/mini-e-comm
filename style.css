@@ -48,7 +48,7 @@ section{
     padding: 5px;
 }
 
-input, select, button{
+input, select, button, textarea{
     padding: 5px 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
@@ -91,3 +91,19 @@ form > div:last-child{
     gap: 10px;
 }
 
+.flex{
+    display: flex;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    box-shadow: 0 0 5px #afafaf;
+}
+
+.card.product > h3, .card.product > div, .card.product > p{
+    margin: 0;
+    padding: 10px;
+    text-wrap: wrap;
+}
